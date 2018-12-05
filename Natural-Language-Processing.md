@@ -1,6 +1,8 @@
 ## Index
 1. [Text Processing Pipeline](#1-text-processing-pipeline)
 
+---
+
 ## 1. Text Processing Pipeline
 
 The typical text processing pipeline converts a dirty natural language text into a sequence of normalized tokens which can be used for further analysis. The process has the following steps:
@@ -17,3 +19,5 @@ The typical text processing pipeline converts a dirty natural language text into
 
 **Implementation**  
 A Python implementation of this complete (basic) process can be found in [this notebook]().
+
+---
