@@ -1,9 +1,9 @@
 ## Index
-1. [Text Processing Pipeline](#1-text-processing-pipeline)
+1. [Text Processing Pipeline](#text-processing-pipeline)
 
 ---
 
-## 1. Text Processing Pipeline
+## Text Processing Pipeline
 
 The typical text processing pipeline converts a dirty natural language text into a sequence of normalized tokens which can be used for further analysis. The process has the following steps:
 - **Capturing text**: from files, webs, data bases,...
@@ -18,6 +18,6 @@ The typical text processing pipeline converts a dirty natural language text into
 - **Stemming and Lemmatization**: useful to further normalize our tokens, so that different variations and modifications of words with similar meaning are considered the same. Usually, lemmatization is done before stemming, as it is more "intelligent" and its results can be used as input for the stemming process.
 
 **Implementation**  
-A Python implementation of this complete (basic) process can be found in [this notebook]().
+A Python implementation of this complete (basic) process can be found in [this notebook](https://github.com/josealberto-arcos-sanchez/data-science-knowledge/blob/master/NLP/text_processing.ipynb).
 
 ---
