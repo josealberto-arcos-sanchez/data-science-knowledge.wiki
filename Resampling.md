@@ -4,8 +4,9 @@ Resampling methods help us estimate the performance of our model in new (unseen)
 
 ## Resources
 
+---
 **mlr** package documentation is great in general, as it is for this particular subject:  
-[mlr package doc on resampling](https://mlr-org.github.io/mlr/articles/resample.html#defining-the-resampling-strategy)  
+[mlr package doc on resampling](https://mlr.mlr-org.com/articles/tutorial/resample.html)  
 
 ---
 Interesting paper explaining advantages and disadvantages of every resampling method. It is applied to genetics, and to data sets with more features than samples, but its conclusions are useful for every project:  
