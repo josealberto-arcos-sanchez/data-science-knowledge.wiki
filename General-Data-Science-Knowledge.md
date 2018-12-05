@@ -1,5 +1,8 @@
 # General Data Science Knowledge
 
+1. [Always use all the domain knowledge at your disposal](#1-always-use-all-the-domain-knowledge-at-your-disposal)
+
+
 ### 1. Always use all the domain knowledge at your disposal
 
 Models and algorithms are silly. They know nothing, and they can just learn what we show to them. So, in order to obtain the most from them, we need to make things easy. 
