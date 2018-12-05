@@ -25,5 +25,6 @@ consideration of the efficient leave-one-out cross-validation for fast model tun
 tuning is required, and subsampling or repeated cross-validation in all other cases (see
 Figure 3)"*  
 
-[Resampling Strategies for Model Assessment and Selection](https://www.researchgate.net/publication/226334863_Resampling_Strategies_for_Model_Assessment_and_Selection)  
+[Resampling Strategies for Model Assessment and Selection](https://www.researchgate.net/publication/226334863_Resampling_Strategies_for_Model_Assessment_and_Selection)
+  
 ---
