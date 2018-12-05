@@ -1,5 +1,3 @@
-# Data Science Knowledge Wiki
-
 ## Index of contents
 - [General Data Science knowledge](https://github.com/josealberto-arcos-sanchez/data-science-knowledge/wiki/General-Data-science-knowledge) 
 - [Resampling](https://github.com/josealberto-arcos-sanchez/data-science-knowledge/wiki/Resampling)
