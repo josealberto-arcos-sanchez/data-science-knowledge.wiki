@@ -4,7 +4,6 @@ Resampling methods help us estimate the performance of our model in new (unseen)
 
 ## Resources
 
----
 **mlr** package documentation is great in general, as it is for this particular subject:  
 [mlr package doc on resampling](https://mlr-org.github.io/mlr/articles/resample.html#defining-the-resampling-strategy)  
 
@@ -27,3 +26,4 @@ tuning is required, and subsampling or repeated cross-validation in all other ca
 Figure 3)"*  
 
 [Resampling Strategies for Model Assessment and Selection](https://www.researchgate.net/publication/226334863_Resampling_Strategies_for_Model_Assessment_and_Selection)  
+---
