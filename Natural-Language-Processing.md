@@ -1,5 +1,6 @@
 ## Index
 1. [Text Processing Pipeline](#text-processing-pipeline)
+2. [Part Of Speech Tagging](#part-of-speech-tagging)
 
 ---
 
@@ -21,3 +22,6 @@ The typical text processing pipeline converts a dirty natural language text into
 A Python implementation of this complete (basic) process can be found in [this notebook](https://github.com/josealberto-arcos-sanchez/data-science-knowledge/blob/master/NLP/text_processing.ipynb).
 
 ---
+
+## Part Of Speech Tagging
+TODO
