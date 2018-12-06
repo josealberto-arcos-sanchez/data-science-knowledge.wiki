@@ -1,5 +1,6 @@
 ## Index
 1. [Intelligent chatbot using HMMs](#intelligent-chatbot-using-hmms)
+1. [Extreme Incremental Modeling (ArcosSan method)](#extreme-incremental-modeling-arcossan-method)
 
 ---
 
@@ -21,3 +22,11 @@ Etc
 The variability of natural language is huge, but if we focus on a particular field (a chatbot with a specific task) and reduce variability with the typical text processing pipeline, this may be doable!
 
 Once the HMM is trained, another model would be necessary in order to link ideas. For example, the chatbot needs to know that a correct answer to State 1 is State 3.
+
+---
+
+## Extreme Incremental Modeling (ArcosSan method)
+
+
+
+---
