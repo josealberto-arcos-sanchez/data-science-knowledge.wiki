@@ -27,11 +27,10 @@ Once the HMM is trained, another model would be necessary in order to link ideas
 
 ## Extreme Incremental Modeling (ArcosSan method)
 
-This is a crazy idea I want to try as soon as possible :smiley:  
-It is inspired in bayesian networks and similar approaches.
+This is a crazy idea I want to try as soon as possible. It is inspired in Bayesian Networks and similar approaches.
 
 When using machine learning, we usually create a set of features and throw them to a model. But I find that method quite ineffective for some projects for several reasons:
-- We usually don't give the model explicit information about feature relationship, even when we know it.
+- We usually don't give the model explicit information about feature relationship, even when we know it. Something as simple as dependence or independence between features is specially interesting at this point. Causality is even better!
 - We often input as much information as possible. But most of the time, we are just increasing the noise in the input.
 - Interpretability. It is usually very difficult (or just impossible) to perfectly understand what's going on in our model. So we loose the ability to understand the complete pipeline!
 - This way of working does not encourage the data scientist to better (deeper) understand the problem at hand.
@@ -47,5 +46,12 @@ So, I propose the following modeling method:
 1. Create a two-feature model to solve the problem. Understand how the new feature changes the previous model.
 1. Calculate the metric and save all the pipeline. Has your model improved?
 1. Repeat the process endlessly :smile: 
+
+The final result should be:
+- A deep understanding of the problem.
+- A useful extended data set.
+- A good model you understand quite well.
+
+This method is also very "agile-minded". Fast and complete iterations. Each iteration finishes with a complete model, subject to be improved in later iterations.
 
 ---
