@@ -1,7 +1,8 @@
-# General Data Science Knowledge
+## Index
 
 1. [Always use all the domain knowledge at your disposal](#1-always-use-all-the-domain-knowledge-at-your-disposal)
 
+---
 
 ### 1. Always use all the domain knowledge at your disposal
 
