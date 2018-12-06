@@ -37,5 +37,15 @@ When using machine learning, we usually create a set of features and throw them 
 - This way of working does not encourage the data scientist to better (deeper) understand the problem at hand.
 
 So, I propose the following modeling method:
-1. 
+1. Study the problem. Understand the theory, the way things work, as best as you can.
+1. Perform a deep exploratory analysis of the data set at hand.
+1. Define a well-suited metric.
+1. Choose the variable you consider is the most important to predict the target variable. It may not be in your data set right now! If it isn't, can you build it? You may need to create a model using external data. This model should start being a one-feature model.
+1. Create a one-feature model to solve the problem. You can plot the model, so it is fully understandable!
+1. Calculate the metric and save all the pipeline.
+1. Choose another important variable. It may not be in your data set...!
+1. Create a two-feature model to solve the problem. Understand how the new feature changes the previous model.
+1. Calculate the metric and save all the pipeline. Has your model improved?
+1. Repeat the process endlessly :smile: 
+
 ---
