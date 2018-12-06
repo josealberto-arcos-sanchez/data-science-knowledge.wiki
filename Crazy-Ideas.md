@@ -27,6 +27,15 @@ Once the HMM is trained, another model would be necessary in order to link ideas
 
 ## Extreme Incremental Modeling (ArcosSan method)
 
+This is a crazy idea I want to try as soon as possible :smiley:  
+It is inspired in bayesian networks and similar approaches.
 
+When using machine learning, we usually create a set of features and throw them to a model. But I find that method quite ineffective for some projects for several reasons:
+- We usually don't give the model explicit information about feature relationship, even when we know it.
+- We often input as much information as possible. But most of the time, we are just increasing the noise in the input.
+- Interpretability. It is usually very difficult (or just impossible) to perfectly understand what's going on in our model. So we loose the ability to understand the complete pipeline!
+- This way of working does not encourage the data scientist to better (deeper) understand the problem at hand.
 
+So, I propose the following modeling method:
+1. 
 ---
