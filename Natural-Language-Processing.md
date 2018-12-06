@@ -1,6 +1,6 @@
 ## Index
 1. [Text Processing Pipeline](#text-processing-pipeline)
-2. [Part Of Speech Tagging](#part-of-speech-tagging)
+1. [Part Of Speech Tagging](#part-of-speech-tagging)
 
 ---
 
