@@ -54,4 +54,6 @@ The final result should be:
 
 This method is also very "agile-minded". Fast and complete iterations. Each iteration finishes with a complete model, subject to be improved in later iterations.
 
+The final model will probably be deep, as this process promotes the creation of features over other features. And each step will be composed of simple and transparent models.
+
 ---
