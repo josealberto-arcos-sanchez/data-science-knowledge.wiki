@@ -1,6 +1,6 @@
 ## Index of contents
 - [[General Data Science knowledge|General Data Science knowledge]]
-- [[Resampling|Resampling]]
+- [[Typical Data Science Pipeline with Tabular Data|Typical Data Science Pipeline with Tabular Data]]
 - [[Natural Language Processing|Natural Language Processing]]
 - [[Crazy Ideas|Crazy Ideas]]
 
