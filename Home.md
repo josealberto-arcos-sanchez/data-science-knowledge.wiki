@@ -1,4 +1,4 @@
-## Index of contents
+## Contents
 - [[General Data Science knowledge|General Data Science knowledge]]
 - [[Typical Data Science Pipeline with Tabular Data|Typical Data Science Pipeline with Tabular Data]]
 - [[Natural Language Processing|Natural Language Processing]]
