@@ -56,4 +56,6 @@ This method is also very "agile-minded". Fast and complete iterations. Each iter
 
 The final model will probably be deep, as this process promotes the creation of features over other features. And each step will be composed of simple and transparent models.
 
+One important detail is to avoid building a "greedy" model in the sense of selecting only the most likely class in each step. That may drastically reduce performance. It is better to assign probabilities to each class and to use all the classes (or at least some of them) in the subsequent calculations.
+
 ---
