@@ -4,4 +4,4 @@ I will compile here all the interesting solutions/tools to work with data bigger
 ## MonetDBLite
 Very fast [R package](https://github.com/hannesmuehleisen/MonetDBLite-R) (based on the [MonetDB](https://www.monetdb.org/Home) data base) to perform SQL queries over files in your HDD. The data needs to be initally transformed to a specific format (the package has tools to perform this transformation). After that transformation, SQL queries can be performed over the data set in a VERY FAST way (almost as fast as data.table operations!).
 
-TODO: Look at MonetDB. It is open source, has integrated dpyr and it looks like [it lets to lauch R scripts directly](https://www.monetdb.org/content/embedded-r-monetdb)!
+**TODO:** Look at MonetDB. It is open source, has integrated dpyr and it looks like [it lets to lauch R scripts directly](https://www.monetdb.org/content/embedded-r-monetdb)!
