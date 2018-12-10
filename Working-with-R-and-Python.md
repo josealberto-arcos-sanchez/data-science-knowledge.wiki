@@ -11,4 +11,4 @@ The problem with this approach is that it is only available when using R noteboo
 ### Reticulate
 Another great way is to use the great [reticulate](https://github.com/rstudio/reticulate) package to use Python from R. This approach is more flexible, as you can use it is any script or tool. You don't need to use an R notebook over RStudio as before. 
 
-A great example that shows how to use Scikit-Learn from R can be found [here](https://github.com/josealberto-arcos-sanchez/r-scikit-learn).
+A great example that shows how to use Scikit-Learn from R can be found [here](https://github.com/josealberto-arcos-sanchez/data-science-knowledge/tree/master/R_and_Python/R_Scikit_Learn).
