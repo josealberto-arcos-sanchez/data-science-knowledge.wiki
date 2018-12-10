@@ -9,4 +9,6 @@ The easiest way to use R and Python together is through RStudio Notebooks, where
 The problem with this approach is that it is only available when using R notebooks in the last version of RStudio.
 
 ### Reticulate
-Another great way is to use the great [reticulate](https://github.com/rstudio/reticulate) package to use Python from R. This approach is more flexible, as you can use it is any script or tool. You don't need to use an R notebook over RStudio as before.
+Another great way is to use the great [reticulate](https://github.com/rstudio/reticulate) package to use Python from R. This approach is more flexible, as you can use it is any script or tool. You don't need to use an R notebook over RStudio as before. 
+
+A great example that shows how to use Scikit-Learn from R can be found [here](https://github.com/josealberto-arcos-sanchez/r-scikit-learn).
